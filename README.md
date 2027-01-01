@@ -11,6 +11,7 @@ A curated list of awesome datasets for the Swedish market.
 - [Regional](#regional)
 - [Transport](#transport)
 - [Construction](#construction)
+- [Web](#web)
 - [Misc](#misc)
 - A __[wish list](#wish-list)__ of things we'd like to see datasets for
 - [Dataset portals](#dataset-portals)
@@ -34,6 +35,10 @@ A curated list of awesome datasets for the Swedish market.
 - [Swedish Construction Terminology Glossary](https://github.com/zaragoza-ab/swedish-construction-terminology) - 350+ terms trilingual (SV/EN/PL). CC BY 4.0.
 - [Swedish Construction Cost Database 2026](https://github.com/zaragoza-ab/construction-cost-sweden-2026) - Pricing for 50+ categories with regional adjustments. CC BY 4.0.
 - [Swedish Building Materials Specifications](https://github.com/zaragoza-ab/byggmaterial-spec-sweden) - Concrete classes, wood grades, insulation lambdas, fire classes. CC BY 4.0.
+
+## Web
+
+- [Swedish websites in numbers](https://idunblue.com/en/research/) - Counts of the Swedish web: what .se websites are built with, AI-built websites month by month, å/ä/ö in domain names and withdrawal buttons in online shops. CSV, CC BY 4.0. Some column names are in Swedish.
 
 ## Misc
 
